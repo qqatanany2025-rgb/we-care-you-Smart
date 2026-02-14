@@ -1,0 +1,9 @@
+{
+  "name": "We Care Smart",
+  "description": "A smart, multi-language platform for digital health, pregnancy tracking, nutrition analysis, and lifestyle advice, powered by advanced Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

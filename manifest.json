@@ -1,0 +1,18 @@
+
+{
+  "name": "We Care Smart",
+  "short_name": "WeCare",
+  "description": "نظام ذكي متكامل للعناية بالصحة والحمل والتربية",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2966/2966327.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
